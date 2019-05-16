@@ -1,7 +1,9 @@
-Basic Conventions
-===========================
+### Basic Conventions
+<!-- =========================== -->
 
-> Folder structure options and naming conventions for software projects
+<br />
+
+> Folder and file structure options with naming conventions when creating software projects
 
 <br />
 
@@ -133,9 +135,8 @@ Citation Format
 -->
 
 <br />
-<br />
 
-## Tags
+## Keywords
 
 > project conventions, folder structure, file structure, folder directories, repository structure, project structure, project architecture
 
