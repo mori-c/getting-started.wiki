@@ -190,13 +190,19 @@ You can tell GitHub to ignore (or escape) Markdown formatting by using `\` befor
 ## Footnotes 
 
 Reference ⋱ <sup> [00](#AA) ・ [00](#AA)</sup>
+```
+<sup> [00](#AA) ・ [00](#AA)</sup>
+```
 
 [Github Flavoured Markdown](https://stackoverflow.com/questions/25579868/how-to-add-footnotes-to-github-flavoured-markdown) Footnotes: 
+
+```
+<a name="AA">00</a> : Authors, et al., [Article Title](article url), Month Year, [Journal / Site / Repo](url), commit #
+```
 
 * <a name="AA">00</a> ⌇ Authors, et al., [Article Title](article url), Month Year, [Journal / Site / Repo](url), commit #
 * <a name="AA">00</a> ・ Authors, et al., [Article Title](article url), Month Year, [Journal / Site / Repo](url), commit #
 * <a name="AA">00</a> ⋰ Authors, et al., [Article Title](article url), Month Year, [Journal / Site / Repo](url), commit #
-* <a name="AA">00</a> : Authors, et al., [Article Title](article url), Month Year, [Journal / Site / Repo](url), commit #
 
 
 <br />
