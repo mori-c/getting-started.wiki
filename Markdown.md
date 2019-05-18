@@ -13,6 +13,7 @@ Create sophisticated formatting for your prose and code on GitHub with simple sy
 * [Relative links](https://help.github.com/en/articles/basic-writing-and-formatting-syntax#relative-links)
 * [Lists](https://help.github.com/en/articles/basic-writing-and-formatting-syntax#lists)
 * [Task lists](https://help.github.com/en/articles/basic-writing-and-formatting-syntax#task-lists)
+* [Tables](https://help.github.com/en/articles/organizing-information-with-tables)  —  <sup>New</sup>
 * [Mentioning people and teams](https://help.github.com/en/articles/basic-writing-and-formatting-syntax#mentioning-people-and-teams)
 * [Referencing issues and pull requests](https://help.github.com/en/articles/basic-writing-and-formatting-syntax#referencing-issues-and-pull-requests)
 * [Content attachments](https://help.github.com/en/articles/basic-writing-and-formatting-syntax#content-attachments)
@@ -109,6 +110,85 @@ If a task list item description begins with a parenthesis, you'll need to escape
 `- [ ] \(Optional) Open a followup issue`
 
 For more information, see "[About task lists](https://help.github.com/en/articles/about-task-lists)."
+
+
+**[Tables](https://help.github.com/en/articles/organizing-information-with-tables)**
+---
+
+Creating a table
+```
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+```
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+Formatting content within your table
+```
+| Left-aligned | Center-aligned | Right-aligned |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
+```
+| Left-aligned | Center-aligned | Right-aligned |
+| :---         |     :---:      |          ---: |
+| git status   | git status     | git status    |
+| git diff     | git diff       | git diff      |
+
+
+Piping and special characters
+```
+| Name     | Character |
+| ---      | ---       |
+| Backtick | `         |
+| Pipe     | \|        |
+```
+| Name     | Character |
+| ---      | ---       |
+| Backtick | `         |
+| Pipe     | \|        |
+
+Here's another table example by [Adam Pritchard](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+```
+Colons can be used to align columns.
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+There must be at least 3 dashes separating each header cell.
+The outer pipes (|) are optional, and you don't need to make the 
+raw Markdown line up prettily. You can also use inline Markdown.
+
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
+```
+
+> Colons can be used to align columns.
+ 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+> There must be at least 3 dashes separating each header cell.
+> The outer pipes (|) are optional, and you don't need to make the raw Markdown line up prettily. 
+> You can also use inline Markdown.
+
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
+
 
 **[Mentioning people and teams](https://help.github.com/en/articles/basic-writing-and-formatting-syntax#mentioning-people-and-teams)**
 ---
